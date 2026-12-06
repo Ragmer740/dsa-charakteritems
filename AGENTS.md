@@ -33,6 +33,16 @@ dessen Einträge auf den Charakterbogen gezogen werden.
 - Datenformat am besten aus der echten Welt übernehmen (Foundry-MCP `foundry-mcp` oder
   „Daten exportieren“ in Foundry), weil sich die DSA5-Felder je Version unterscheiden können.
 
+### Erkenntnisse aus Tests (2026-12-06, DSA5 8.2.5, Foundry 14.371)
+
+- Das Kompendium lädt, und Items kommen ohne Datenverlust am Charakter an.
+- Damit Ausrüstung sich wie ein Behältnis verhält (z. B. Rucksack), braucht sie
+  `equipmentType: "bags"`, ein Fassungsvermögen (`capacity`) über 0 und `worn.wearable: true`.
+  Das genaue Feldformat vor dem Schreiben per MCP an einem offiziellen Item aus `dsa5-core`
+  (z. B. „Lederrucksack“) nachsehen.
+- In der Welt gibt es den Test-Charakter „Testheld (Modultest)“ für Tests. Andere Charaktere
+  nicht verändern.
+
 ## Umgebung
 
 - Lokal ist kein Node installiert, das Kompendium wird nur in GitHub Actions gebaut
