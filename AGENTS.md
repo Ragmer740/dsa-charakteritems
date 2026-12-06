@@ -3,6 +3,13 @@
 Foundry-VTT-Modul (v14) für das System DSA5. Es enthält nur ein Item-Kompendium,
 dessen Einträge auf den Charakterbogen gezogen werden.
 
+## Öffentliches Repo: keine Regeltexte
+
+- Dieses Repo ist öffentlich (nötig für den Foundry-Download). Hier landen **keine** Inhalte aus
+  DSA-PDFs oder offiziellen Kompendien (Beschreibungen, Regeln, Voraussetzungen, Werte-Tabellen).
+- Inhalte aus den eigenen PDFs des Nutzers werden im privaten Ordner `D:\DSA\dsa5-ergaenzung`
+  verarbeitet und per Foundry-MCP direkt in die Welt importiert.
+
 ## Commits
 
 - **Regelmäßig committen, in kleinen, in sich sinnvollen Schritten.** Ein Commit = eine Änderung,
