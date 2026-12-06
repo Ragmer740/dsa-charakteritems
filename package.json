@@ -6,6 +6,6 @@
     "build": "node tools/build-packs.mjs"
   },
   "devDependencies": {
-    "@foundryvtt/foundryvtt-cli": "^1.1.0"
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
   }
 }
