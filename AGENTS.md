@@ -1,0 +1,40 @@
+# Hinweise für KI-Agenten
+
+Foundry-VTT-Modul (v14) für das System DSA5. Es enthält nur ein Item-Kompendium,
+dessen Einträge auf den Charakterbogen gezogen werden.
+
+## Commits
+
+- **Regelmäßig committen, in kleinen, in sich sinnvollen Schritten.** Ein Commit = eine Änderung,
+  die man in einem Satz beschreiben kann (z. B. ein neues Item oder eine Gruppe zusammengehöriger
+  Items, eine Workflow-Anpassung, eine Doku-Änderung). Nicht alles am Ende in einen Commit packen.
+- Werkzeug-/Build-Änderungen, Item-Inhalte und Versionserhöhungen getrennt committen.
+- Commit-Nachrichten auf Deutsch, kurz und im Präsens/Imperativ
+  (z. B. „Items: Heiltrank und Kletterseil hinzufügen“).
+- Nach jedem Commit auf `main` pushen (git und `gh` sind eingerichtet). Ein Push ohne neue
+  Versionsnummer löst kein Release aus und ist daher gefahrlos.
+- Bestehende, bereits gepushte Commits nicht umschreiben (kein amend/rebase/force-push).
+
+## Release
+
+- Ein Release entsteht nur, wenn `version` in `module.json` neu ist: GitHub Actions baut dann das
+  Kompendium und veröffentlicht `module.json` und `module.zip`. Der Nutzer aktualisiert danach
+  nur in der Foundry-Adminoberfläche.
+- Die Versionserhöhung ist ein eigener Commit am Ende einer Reihe von Änderungen, nicht bei jedem
+  Commit. Vorher mit dem Nutzer klären, ob veröffentlicht werden soll.
+- Nach dem Push den Workflow prüfen (`gh run watch`) und im Log nach „Kompendium … Items gebaut“
+  schauen.
+
+## Items
+
+- Jedes Item ist eine JSON-Datei in `src/packs/charakteritems/` (Unterordner erlaubt).
+- Pflicht: `_id` (genau 16 Buchstaben/Ziffern, eindeutig), `name`, `type`, `system`.
+  `_key` wird beim Build automatisch gesetzt, nicht von Hand pflegen.
+- Datenformat am besten aus der echten Welt übernehmen (Foundry-MCP `foundry-mcp` oder
+  „Daten exportieren“ in Foundry), weil sich die DSA5-Felder je Version unterscheiden können.
+
+## Umgebung
+
+- Lokal ist kein Node installiert, das Kompendium wird nur in GitHub Actions gebaut
+  (`tools/build-packs.mjs`, Foundry-CLI 3.x).
+- Foundry läuft auf einem fremden Server; es gibt keinen direkten Dateizugriff.
