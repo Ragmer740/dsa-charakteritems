@@ -1,0 +1,24 @@
+{
+  "_id": "dsaCharItemBsp01",
+  "name": "Beispiel: Rucksack",
+  "type": "equipment",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": {
+      "value": "<p>Testeintrag des Moduls DSA Charakteritems. Kann gelöscht werden, sobald echte Items da sind.</p>"
+    },
+    "gmdescription": { "value": "" },
+    "price": { "value": 4 },
+    "quantity": { "value": 1 },
+    "weight": { "value": 1 },
+    "effect": { "value": "" },
+    "equipmentType": { "value": "misc" },
+    "structure": { "max": 0, "value": 0 },
+    "worn": { "value": false, "wearable": false }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": { "default": 0 },
+  "flags": {}
+}
