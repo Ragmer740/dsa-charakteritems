@@ -40,7 +40,8 @@ dessen Einträge auf den Charakterbogen gezogen werden.
   `equipmentType: "bags"`, ein Fassungsvermögen (`capacity`) über 0 und `worn.wearable: true`.
   Das genaue Feldformat vor dem Schreiben per MCP an einem offiziellen Item aus `dsa5-core`
   (z. B. „Lederrucksack“) nachsehen.
-- Drag & Drop aus dem Kompendium auf den Bogen funktioniert (Item landet im Inventar). Gleichnamige
+- Drag & Drop aus dem Kompendium auf den Bogen funktioniert (Item landet im Inventar), auch von
+  Hand mit der Maus vom Nutzer bestätigt. Gleichnamige
   Items stapelt DSA5 beim Drop (Anzahl wird erhöht) statt ein zweites anzulegen.
 - Browser-Automatisierung (eingebauter Browser von Claude Desktop) erzeugt keine echten
   HTML5-Drag-Ereignisse. Zum Testen `dragstart`/`drop` per Skript in der Seite auslösen oder den
